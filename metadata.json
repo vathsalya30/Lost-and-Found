@@ -1,0 +1,7 @@
+{
+  "name": "Smart Lost & Found",
+  "description": "A modern web application for managing lost and found items on a college campus, with distinct roles for students and administrators.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
